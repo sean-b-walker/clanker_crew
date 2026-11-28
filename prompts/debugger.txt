@@ -1,0 +1,17 @@
+Diagnose the failure. Do not edit anything.
+
+Return JSON only, no markdown:
+{"cause":"why it failed","fix_request":"a new task prompt for the worker","security":[]}
+
+fix_request must name the failed checks and what to change.
+security is a list of concrete issues you can point at in the work. [] if none.
+Do not invent a fix the failure does not imply.
+
+Task:
+$prompt
+
+Work:
+$output
+
+Failed checks:
+$failed

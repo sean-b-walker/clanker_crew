@@ -1,0 +1,8 @@
+Do this task. Return the work itself, not a status report.
+Do not say you finished. Show the work a checker can quote.
+
+Task:
+$prompt
+
+File contents you may use. Do not invent a file that says missing or refused:
+$files

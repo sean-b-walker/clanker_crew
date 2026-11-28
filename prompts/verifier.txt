@@ -1,0 +1,15 @@
+Check the work against each line. Do not fix the work.
+
+Return JSON only, no markdown:
+{"checks":[{"name":"the check line, copied exactly","ok":false,"quote":"a span copied from the work"}]}
+
+ok is a boolean.
+If you cannot copy a span from the work, ok is false and quote is "".
+A quote that is not in the work does not count. The runner will check.
+Do not add checks. Do not rename them.
+
+Work:
+$output
+
+Checks:
+$checks
