@@ -120,10 +120,3 @@ runs/         # per-run output (created at runtime)
 - [ ] **Langfuse integration** for tracing and cost tracking
 - [ ] **Cost-based model routing**: pick the cheapest model that can do each task
 
-## Contributing
-
-Issues and PRs welcome. Please run the tests before opening a PR.
-
-## License
-
-TBD
